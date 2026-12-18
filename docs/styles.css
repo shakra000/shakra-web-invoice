@@ -276,14 +276,25 @@ footer a { color: var(--text); }
 }
 
 @media print {
-  @page { size: A4; margin: 14mm; }
-  body { background: #fff; color: #000; }
-  .bg, header.top, footer, .form-col, .note, .preview-col > .note { display: none !important; }
-  main { max-width: none; padding: 0; }
-  h1, .lede { display: none; }
-  .layout { display: block; margin: 0; }
-  .paper-wrap { border: 0; background: #fff; padding: 0; overflow: visible; }
-  .paper { box-shadow: none; border-radius: 0; padding: 0; width: 100%; min-width: 0; font-size: 12px; }
-  .paper .doc h3 { color: #b3142c; }
-  .paper .totals .grand { border-top-color: #b3142c; }
+  @page { size: A4; margin: 0; }
+  html, body { margin: 0 !important; padding: 0 !important; background: #fff !important; color: #000 !important; overflow: visible !important; }
+  body > *:not(main) { display: none !important; }
+  main { margin: 0 !important; padding: 0 !important; max-width: 100% !important; width: 100% !important; }
+  h1, .lede, .form-col { display: none !important; }
+  .layout { display: block !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+  .preview-col, .paper-wrap { display: block !important; margin: 0 !important; padding: 0 !important; border: 0 !important; background: #fff !important; box-shadow: none !important; width: 100% !important; max-width: 100% !important; overflow: visible !important; }
+  .note { display: none !important; }
+  .paper {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 16mm 14mm !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 12px;
+  }
+  .paper table { width: 100% !important; }
+  .paper .doc h3 { color: #b3142c !important; }
+  .paper .totals { width: 46% !important; }
+  .paper .totals .grand { border-top-color: #b3142c !important; }
 }
