@@ -28,18 +28,18 @@
   }
 
   var sample = {
-    fromName: 'Majida Shakra',
+    fromName: 'Nour Haddad',
     fromLine: 'Web developer and technical writer',
-    fromEmail: 'majidayehyashakra@gmail.com',
-    clientName: 'Alefredo EdTech',
-    clientEmail: 'a.aljammal@alefredoedtech.com',
+    fromEmail: 'hello@example.com',
+    clientName: 'Cedar Studio',
+    clientEmail: 'billing@example.com',
     number: 'INV-2026-014',
     currency: 'USD',
     issueDate: '2026-12-18',
     dueDate: '2027-01-01',
     items: [
-      { description: 'Algebra 1 review, chapters 1-3', qty: 3, rate: 20 },
-      { description: 'Curriculum notes for the reviewer report', qty: 1, rate: 15 }
+      { description: 'Website pages, first three', qty: 3, rate: 20 },
+      { description: 'Handover notes', qty: 1, rate: 15 }
     ],
     taxRate: 0,
     discountRate: 0,
