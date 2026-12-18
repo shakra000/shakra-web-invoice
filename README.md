@@ -36,6 +36,7 @@ The arithmetic lives in `docs/invoice.js`, which has no DOM and no dependencies,
 
 ```
 docs/index.html    the page
+docs/logo.png      the Shakra logo used in the header
 docs/styles.css    the dark circuit look, plus the print rules
 docs/invoice.js    the arithmetic and the checks, no dependencies
 docs/app.js        wiring the form to the invoice paper
